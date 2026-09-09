@@ -1,8 +1,39 @@
-# Projeto de Grafos - Lagoa Nova, Natal/RN
+# Dijkstra — Grafos e Menor Caminho
 
-Este projeto modela um cenário de deslocamento urbano em Lagoa Nova usando um grafo ponderado e não direcionado.
+> Projeto de conclusão do curso de Matemática Computacional Aplicada, desenvolvido para demonstrar a aplicação do algoritmo de Dijkstra na busca pelo menor caminho em um grafo urbano baseado em locais reais de Natal/RN.
 
-## Vértices
+##  Sobre o projeto
+
+O projeto modela um cenário de deslocamento urbano na região de Lagoa Nova, em Natal/RN, utilizando um **grafo ponderado e não direcionado**.
+
+Os locais reais são representados como vértices, enquanto as conexões entre eles representam possíveis rotas. Os pesos das arestas representam distâncias aproximadas em quilômetros.
+
+A aplicação permite selecionar um ponto de origem e um destino e visualizar de forma interativa o menor caminho calculado pelo algoritmo de Dijkstra.
+
+##  Funcionalidades
+
+- Seleção de origem e destino
+- Visualização interativa do grafo
+- Cálculo do menor caminho
+- Destaque visual da rota encontrada
+- Exibição do custo total do caminho
+- Visualização das etapas do algoritmo
+- Histórico das relaxações realizadas pelo Dijkstra
+
+##  Algoritmo
+
+A implementação do **Dijkstra** foi desenvolvida em JavaScript e retorna:
+
+- Menor caminho encontrado
+- Custo total
+- Distâncias calculadas
+- Histórico das etapas de execução
+
+Os pesos utilizados no grafo são aproximações definidas para fins didáticos e acadêmicos.
+
+##  Locais utilizados
+
+O grafo utiliza pontos conhecidos de Natal/RN e região:
 
 - Midway Mall
 - UnP Salgado Filho
@@ -11,43 +42,19 @@ Este projeto modela um cenário de deslocamento urbano em Lagoa Nova usando um g
 - Nordestão Salgado Filho
 - IFRN
 - UFRN
-- Festa do Boi em Parnamirim
+- Festa do Boi — Parnamirim
 
-## Modelo matemático
+##  Tecnologias
 
-- Vértices representam locais reais.
-- Arestas representam conexões viárias possíveis entre esses locais.
-- Pesos representam distância aproximada em quilômetros.
+- React
+- JavaScript
+- Vite
+- SVG
+- Algoritmos e Estruturas de Dados
 
-## Observação importante
+##  Executando o projeto
 
-Os pesos foram definidos como uma aproximação didática para o trabalho acadêmico. A ideia é permitir a explicação do algoritmo de Dijkstra com um conjunto de pontos conhecidos e um caminho final fácil de justificar.
+Clone o repositório:
 
-## Caminho de estudo sugerido
-
-Uma boa origem e destino para demonstrar o algoritmo é:
-
-- Origem: Midway Mall
-- Destino: Festa do Boi em Parnamirim
-
-Isso permite comparar rotas alternativas e mostrar por que o algoritmo escolhe o menor custo acumulado.
-
-## Algoritmo
-
-O projeto já inclui uma implementação de Dijkstra em JavaScript puro na pasta `src/algorithms`.
-
-Ela retorna:
-
-- caminho final;
-- custo total;
-- distâncias atualizadas;
-- histórico passo a passo das relaxações feitas pelo algoritmo.
-
-## Interface React
-
-A pasta `src` agora também inclui uma interface React com:
-
-- seleção de origem e destino;
-- visualização do grafo em SVG;
-- destaque automático do menor caminho;
-- painel com as etapas do Dijkstra.
+```bash
+git clone https://github.com/unrealgio/Dijkstra.git
